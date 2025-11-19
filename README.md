@@ -2,7 +2,7 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # React Native Maps and Geolocation: A Complete Guide
 
-Read the full tutorial [here]().
+Read the full tutorial [here](https://www.djamware.com/post/691dcd72073d7c23b0fe935d/react-native-maps-and-geolocation-a-complete-guide).
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
